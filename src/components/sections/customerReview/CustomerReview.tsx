@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, SyntheticEvent } from "react";
+import { useRef } from "react";
 import "./CustomerReview.css";
 import { ArrowLeft, ArrowRight, Star } from "lucide-react";
 import gsap from "gsap";
@@ -22,7 +22,6 @@ const REVIEWS = [
       "The gym provides a range of exercise machines and free weights, making it a well-equipped facility. The staff is friendly and knowledgeable, always ready to offer assistance whenever required. They keep the place clean, creating a motivating atmosphere. It's definitely a great option for anyone looking for a quality workout experience.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/jessy-joseph.webp",
   },
   {
     id: 2,
@@ -33,7 +32,6 @@ const REVIEWS = [
       "I recently visited Fayalwan Gym at Kazhakoottam and I was thoroughly impressed. The gym is impeccably clean, the equipment is well-maintained, and the staff members are friendly, professional, and always willing to help.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/anoop-ajayan.webp",
   },
   {
     id: 3,
@@ -44,7 +42,6 @@ const REVIEWS = [
       "Fayalwan Gym is a must-have fitness centre near Technopark Phase 3. The trainers are incredibly friendly and dedicated, providing excellent guidance throughout my fitness journey. The owner's passion for health and wellness is evident in every aspect of the gym.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/ullas-narayanan.webp",
   },
   {
     id: 4,
@@ -55,7 +52,6 @@ const REVIEWS = [
       "One of the best gyms and easily accessible from Technopark Phase 3. The gym is spacious and the trainers provide enough guidance and support. As a beginner, I am extremely happy with my experience.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/heleena-prakash.webp",
   },
   {
     id: 5,
@@ -66,7 +62,6 @@ const REVIEWS = [
       "The gym is clean, well-maintained, and provides a pleasant workout environment. The trainers are very friendly and always ready to assist whenever needed.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/muhammed-fazil-kp.webp",
   },
   {
     id: 6,
@@ -77,7 +72,6 @@ const REVIEWS = [
       "Very nice air-conditioned facility with adequate machines, friendly trainers available throughout the day, easy access from Technopark Phase 1 & 3, and affordable pricing compared to other gyms nearby.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/nitheesh-krishnan.webp",
   },
   {
     id: 7,
@@ -88,7 +82,6 @@ const REVIEWS = [
       "Wonderful gym with excellent facilities. The trainers are highly experienced, friendly, and always encouraging. I really enjoy working out here.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/gopika-remesan.webp",
   },
   {
     id: 8,
@@ -99,7 +92,6 @@ const REVIEWS = [
       "Kudos to the trainers! They are very friendly, have a great attitude, and the gym itself is spacious and comfortable.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/shad-anwar.webp",
   },
   {
     id: 9,
@@ -110,7 +102,6 @@ const REVIEWS = [
       "The perfect destination to achieve my New Year fitness resolution. A family-friendly gym with a welcoming atmosphere.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/akhil-raj-rm.webp",
   },
   {
     id: 10,
@@ -121,7 +112,6 @@ const REVIEWS = [
       "It's a bit small, but the environment is great and comfortable for regular workouts.",
     date: "1 year ago",
     verified: true,
-    avatar: "/reviews/neil-johnson.webp",
   },
   {
     id: 11,
@@ -132,7 +122,6 @@ const REVIEWS = [
       "Good instructors and a well-maintained gym. A great place for fitness enthusiasts.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/aravind-s.webp",
   },
   {
     id: 12,
@@ -143,7 +132,6 @@ const REVIEWS = [
       "Best place to work out. Spacious gym with the best trainers who provide excellent support and motivation.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/sanjana-muralidhar.webp",
   },
   {
     id: 13,
@@ -154,7 +142,6 @@ const REVIEWS = [
       "Friendly trainers, nice ambiance, and an enjoyable place to achieve fitness goals.",
     date: "2 years ago",
     verified: true,
-    avatar: "/reviews/muhammed-bilal.webp",
   },
   {
     id: 14,
@@ -165,7 +152,6 @@ const REVIEWS = [
       "Superb gym with high-quality equipment and excellent facilities. Highly recommended.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/gowri-shankar.webp",
   },
   {
     id: 15,
@@ -176,7 +162,6 @@ const REVIEWS = [
       "Excellent trainers and a hygienic workout space. The gym is clean, professional, and perfect for daily fitness routines.",
     date: "3 years ago",
     verified: true,
-    avatar: "/reviews/joby-jacob.webp",
   },
 ];
 
@@ -343,15 +328,9 @@ export default function CustomerReview() {
 
                 <div className="cr-card-profile">
                   <img
-                    src={review.avatar}
-                    onError={(e: SyntheticEvent<HTMLImageElement, Event>) => {
-                      const img = e.currentTarget;
-                      img.onerror = null;
-                      img.src =
-                        fallbackAvatars[
-                          (review.id - 1) % fallbackAvatars.length
-                        ];
-                    }}
+                    src={
+                      fallbackAvatars[(review.id - 1) % fallbackAvatars.length]
+                    }
                     alt={review.name}
                     className="cr-profile-avatar"
                   />
