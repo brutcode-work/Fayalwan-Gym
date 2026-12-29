@@ -34,7 +34,7 @@ export default function Home() {
       <TransformationStories />
       <PricingSection />
       <CurrentOffers />
-      <YoutubeGallery />
+      {/* <YoutubeGallery /> */}
 
       {/* <MachinesSection /> */}
 
