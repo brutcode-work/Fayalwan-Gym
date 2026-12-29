@@ -112,6 +112,27 @@ export const COACHES: Coach[] = [
     image:
       "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=1000&auto=format&fit=crop",
   },
+  {
+    id: "arjun-krishnan",
+    number: "05",
+    name: "Arjun Krishnan",
+    role: "Functional Training & Mobility Coach",
+    tenure: "6+ Yrs",
+    certifications: [
+      "NSCA - CPT",
+      "FRCms Mobility Specialist",
+      "Kettlebell Athletics L2",
+    ],
+    specialties: [
+      "Functional Strength",
+      "Kettlebell Conditioning",
+      "Core & Stability",
+      "Endurance Circuits",
+    ],
+    quote:
+      "Control every degree of motion. True power is useless without the stability to own it.",
+    image: "/assets/coach-arjun.jpg",
+  },
 ];
 
 export default function CoachesSection() {
@@ -186,7 +207,7 @@ export default function CoachesSection() {
           label="06 // EXPERT COACHING"
           headTop="People Build Progress."
           headBottom="Coaches Build People."
-          description="Machines don't correct your posture. Dumbbells don't fix your nutrition. Four people do — and you work with all of them."
+          description="Machines don't correct your posture. Dumbbells don't fix your nutrition. Five people do — and you work with all of them."
           sectionName="coaches"
         />
       </div>
