@@ -24,9 +24,9 @@ export interface Coach {
 
 export const COACHES: Coach[] = [
   {
-    id: "alex-varghese",
+    id: "anish",
     number: "01",
-    name: "Alex Varghese",
+    name: "Anish",
     role: "Founder & Head Strength Coach",
     tenure: "12+ Yrs",
     certifications: [
@@ -43,13 +43,12 @@ export const COACHES: Coach[] = [
     ],
     quote:
       "Form dictates function. Lift with scientific intent, not just raw momentum.",
-    image:
-      "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1000&auto=format&fit=crop",
+    image: "/assets/coach-anish.jpg",
   },
   {
-    id: "priya-menon",
+    id: "anoop",
     number: "02",
-    name: "Priya Menon",
+    name: "Anoop",
     role: "Senior Athletic & Performance Coach",
     tenure: "8+ Yrs",
     certifications: [
@@ -65,13 +64,12 @@ export const COACHES: Coach[] = [
     ],
     quote:
       "Strength isn't built in a single sprint; it's forged through daily unyielding discipline.",
-    image:
-      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop",
+    image: "/assets/coach-anoop.jpg",
   },
   {
-    id: "rahul-nair",
+    id: "gayatri",
     number: "03",
-    name: "Rahul Nair",
+    name: "Gayatri",
     role: "Body Recomposition Specialist",
     tenure: "10+ Yrs",
     certifications: [
@@ -87,13 +85,12 @@ export const COACHES: Coach[] = [
     ],
     quote:
       "We measure real progress in centimeters, confidence, and lifelong physical endurance.",
-    image:
-      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1000&auto=format&fit=crop",
+    image: "/assets/coach-gayatri.jpg",
   },
   {
-    id: "ananya-sharma",
+    id: "mridhul",
     number: "04",
-    name: "Dr. Ananya Sharma",
+    name: "Mridhul",
     role: "Sports Physiotherapist & Recovery Lead",
     tenure: "7+ Yrs",
     certifications: [
@@ -109,13 +106,12 @@ export const COACHES: Coach[] = [
     ],
     quote:
       "Rebuild your joint mechanics before pushing peak load. Pain-free power always comes first.",
-    image:
-      "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=1000&auto=format&fit=crop",
+    image: "/assets/coach-mridhul.jpg",
   },
   {
-    id: "arjun-krishnan",
+    id: "neelesh",
     number: "05",
-    name: "Arjun Krishnan",
+    name: "Neelesh",
     role: "Functional Training & Mobility Coach",
     tenure: "6+ Yrs",
     certifications: [
@@ -131,7 +127,7 @@ export const COACHES: Coach[] = [
     ],
     quote:
       "Control every degree of motion. True power is useless without the stability to own it.",
-    image: "/assets/coach-arjun.jpg",
+    image: "/assets/coach-neelesh.jpg",
   },
 ];
 
