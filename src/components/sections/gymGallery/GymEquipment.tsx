@@ -138,7 +138,7 @@ const GALLERY_ITEMS: GalleryMedia[] = [
   },
 ];
 
-const DEFAULT_IMAGE_DURATION_MS = 5000;
+const DEFAULT_IMAGE_DURATION_MS = 3000;
 
 export default function GymEquipement() {
   const sectionRef = useRef<HTMLElement>(null);
